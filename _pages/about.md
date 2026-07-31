@@ -63,7 +63,7 @@ redirect_from:
       </article>
       <article class="focus-card focus-card--blue">
         <h3>ML systems and agents</h3>
-        <p>Edge RAG, wearable medical LLM agents, retrieval acceleration, quantization, and hardware-aware deployment of efficient models.</p>
+        <p>Edge RAG, approximate vector search, wearable medical LLM agents, retrieval acceleration, quantization, and hardware-aware deployment of efficient models.</p>
       </article>
     </div>
   </section>
@@ -74,6 +74,11 @@ redirect_from:
       <h2>Recent publication directions</h2>
     </div>
     <div class="thread-list">
+      <a class="thread-item" href="{{ base_path }}/publication/ASSCC_26">
+        <span>A-SSCC'26</span>
+        <strong>PQ-SIM</strong>
+        <p>CIM-based approximate vector search acceleration for RAG.</p>
+      </a>
       <a class="thread-item" href="{{ base_path }}/publication/ESSERC_26">
         <span>ESSERC'26</span>
         <strong>SwiftCIM</strong>
@@ -113,6 +118,10 @@ redirect_from:
       <h2>Latest updates</h2>
     </div>
     <div class="news-timeline">
+      <article>
+        <time datetime="2026-08-01">Aug 1, 2026</time>
+        <p><strong>A-SSCC'26:</strong> My first-authored paper <em>PQ-SIM</em>, a CIM-based accelerator for approximate vector search in RAG, was accepted.</p>
+      </article>
       <article>
         <time datetime="2026-06-27">June 27, 2026</time>
         <p><strong>ICCAD'26</strong> Two co-first authored papers, Delta-MoE and DBS-CIM, have been accepted by ICCAD'26!</p>

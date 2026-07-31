@@ -61,6 +61,9 @@ Sep. 2019 - Jun. 2023
 
 For the full list, please see my [publications page]({{ base_path }}/publications/) and [Google Scholar profile](https://scholar.google.com/citations?user=JU6McLoAAAAJ&hl=zh-CN).
 
+- **PQ-SIM**
+  A-SSCC, 2026. First author. CIM-based accelerator for approximate vector search in RAG.
+
 - **SwiftCIM: a 55nm 23.2&mu;J/Token L-0.5 ReRAM Coupled Digital CIM Accelerator with Fully-Fused Multi-Head Attention Dataflow for FlashAttention**
   ESSERC, 2026.
 
