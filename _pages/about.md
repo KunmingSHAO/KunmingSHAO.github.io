@@ -233,6 +233,7 @@ redirect_from:
       <article><span>ESSERC'26</span><strong>L-0.5 memory for MHA</strong><p>Kunming Shao and Xiaomeng Wang, HKUST.</p></article>
       <article><span>ICCAD'26</span><strong>MoE compression and scheduling optimization</strong><p>Jiangnan Yu and Kunming Shao, HKUST.</p></article>
       <article><span>ICCAD'26</span><strong>Bit-block sparsity and quantization</strong><p>Xu Chen, SCUT, and Kunming Shao, HKUST.</p></article>
+      <article><span>A-SSCC'26</span><strong>CIM-based approximate vector search for RAG</strong><p>Kunming Shao, HKUST, and Zhipeng Liao, Westlake University.</p></article>
     </div>
   </section>
 
