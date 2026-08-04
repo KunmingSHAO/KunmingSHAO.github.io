@@ -123,7 +123,7 @@ redirect_from:
         </div>
       </a>
       <a class="thread-item" href="{{ base_path }}/publication/DATE_25">
-        <img class="thread-figure" src="{{ base_path }}/images/pubs/DATE_25.jpg" alt="SynDCIM overall framework" loading="lazy">
+        <img class="thread-figure" src="{{ base_path }}/images/pubs/DATE_25.jpg?v=2" alt="SynDCIM Fig.2 and Fig.6" loading="lazy">
         <div class="thread-body">
           <span>DATE'25</span>
           <strong>SynDCIM</strong>
