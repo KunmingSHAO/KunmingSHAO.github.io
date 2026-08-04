@@ -75,7 +75,7 @@ redirect_from:
     </div>
     <div class="thread-list">
       <a class="thread-item" href="{{ base_path }}/publication/ASSCC_26">
-        <img class="thread-figure" src="{{ base_path }}/images/pubs/ASSCC_26.jpg" alt="PQ-SIM overall architecture" loading="lazy">
+        <img class="thread-figure" src="{{ base_path }}/images/pubs/ASSCC_26.jpg?v=2" alt="PQ-SIM overall architecture" loading="lazy">
         <div class="thread-body">
           <span>A-SSCC'26</span>
           <strong>PQ-SIM</strong>
