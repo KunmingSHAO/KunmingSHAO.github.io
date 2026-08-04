@@ -161,7 +161,10 @@
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
-.thread-list,
+.thread-list {
+  grid-template-columns: 1fr;
+}
+
 .collab-grid {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
@@ -211,8 +214,9 @@
 }
 
 .thread-item {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  align-items: stretch;
   min-height: 0;
   padding: 0;
   overflow: hidden;
@@ -230,18 +234,24 @@
 .thread-figure {
   display: block;
   width: 100%;
-  aspect-ratio: 16 / 9;
+  height: 100%;
+  min-height: 9.5rem;
   object-fit: contain;
   object-position: center;
   background: #f3f6f9;
-  border-bottom: 1px solid var(--home-line);
+  border-right: 1px solid var(--home-line);
 }
 
 .thread-body {
   display: flex;
-  flex: 1;
   flex-direction: column;
-  padding: 0.75rem 0.85rem 0.85rem;
+  justify-content: center;
+  gap: 0.15rem;
+  padding: 0.95rem 1rem;
+}
+
+.thread-item p {
+  margin-top: 0.2rem;
 }
 
 .thread-item span,
@@ -305,7 +315,6 @@
 @media (max-width: 900px) {
   .home-stats,
   .focus-grid,
-  .thread-list,
   .collab-grid {
     grid-template-columns: 1fr;
   }
@@ -318,7 +327,14 @@
     font-size: 1.45rem;
   }
 
+  .thread-item {
+    grid-template-columns: 1fr;
+  }
+
   .thread-figure {
+    min-height: 8rem;
     aspect-ratio: 2 / 1;
+    border-right: 0;
+    border-bottom: 1px solid var(--home-line);
   }
 }

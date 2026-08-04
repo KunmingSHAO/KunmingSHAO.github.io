@@ -79,7 +79,7 @@ redirect_from:
         <div class="thread-body">
           <span>A-SSCC'26</span>
           <strong>PQ-SIM</strong>
-          <p>CIM-based approximate vector search acceleration for RAG.</p>
+          <p>A CIM-based accelerator for approximate vector search in RAG. It couples L-0.5 ReRAM with digital CIM macros to speed up IVF-PQ retrieval under tight edge memory and energy budgets.</p>
         </div>
       </a>
       <a class="thread-item" href="{{ base_path }}/publication/ESSERC_26">
@@ -87,7 +87,7 @@ redirect_from:
         <div class="thread-body">
           <span>ESSERC'26</span>
           <strong>SwiftCIM</strong>
-          <p>ReRAM-coupled digital CIM accelerator for FlashAttention dataflow.</p>
+          <p>A 55nm ReRAM-coupled digital CIM accelerator with a fully fused multi-head attention dataflow for FlashAttention, targeting low energy per token for Transformer inference.</p>
         </div>
       </a>
       <a class="thread-item" href="{{ base_path }}/publication/TVLSI_26">
@@ -95,7 +95,7 @@ redirect_from:
         <div class="thread-body">
           <span>IEEE TVLSI</span>
           <strong>FP8 DCIM</strong>
-          <p>Shift-aware aligned-mantissa bitwidth prediction for efficient FP8 computation on digital CIM.</p>
+          <p>A software-hardware co-design for FP8 digital CIM that predicts aligned-mantissa bitwidth on the fly, balancing computation accuracy against energy efficiency during inference.</p>
         </div>
       </a>
       <a class="thread-item" href="{{ base_path }}/publication/DATE_26">
@@ -103,7 +103,7 @@ redirect_from:
         <div class="thread-body">
           <span>DATE'26</span>
           <strong>DS-CIM</strong>
-          <p>Digital stochastic CIM with accurate OR-accumulation for edge AI models.</p>
+          <p>Digital stochastic computing-in-memory with accurate OR-accumulation via sample-region remapping, enabling efficient edge AI inference with reduced accumulation cost.</p>
         </div>
       </a>
       <a class="thread-item" href="{{ base_path }}/publication/BioCAS_25">
@@ -111,7 +111,7 @@ redirect_from:
         <div class="thread-body">
           <span>BioCAS'25</span>
           <strong>Wearable Medical RAG</strong>
-          <p>Memory-efficient retrieval architecture for RAG-enabled wearable medical LLM agents.</p>
+          <p>A memory-efficient hierarchical retrieval architecture for RAG-enabled wearable medical LLM agents, reducing on-device search cost while preserving retrieval quality.</p>
         </div>
       </a>
       <a class="thread-item" href="{{ base_path }}/publication/ISLPED_25">
@@ -119,7 +119,7 @@ redirect_from:
         <div class="thread-body">
           <span>ISLPED'25</span>
           <strong>DIRC-RAG</strong>
-          <p>High-density digital In-ReRAM computation for edge RAG retrieval.</p>
+          <p>A high-density digital In-ReRAM computation architecture for edge RAG retrieval, combining robust MLC ReRAM storage with query-stationary similarity search.</p>
         </div>
       </a>
       <a class="thread-item" href="{{ base_path }}/publication/DATE_25">
@@ -127,7 +127,7 @@ redirect_from:
         <div class="thread-body">
           <span>DATE'25</span>
           <strong>SynDCIM</strong>
-          <p>Performance-aware DCIM compiler with multi-spec subcircuit synthesis.</p>
+          <p>A performance-aware DCIM compiler that synthesizes multi-spec subcircuits under PPA constraints, automating architecture search through layout generation.</p>
         </div>
       </a>
     </div>
