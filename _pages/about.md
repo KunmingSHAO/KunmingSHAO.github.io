@@ -75,39 +75,60 @@ redirect_from:
     </div>
     <div class="thread-list">
       <a class="thread-item" href="{{ base_path }}/publication/ASSCC_26">
-        <span>A-SSCC'26</span>
-        <strong>PQ-SIM</strong>
-        <p>CIM-based approximate vector search acceleration for RAG.</p>
+        <img class="thread-figure" src="{{ base_path }}/images/pubs/ASSCC_26.jpg" alt="PQ-SIM overall architecture" loading="lazy">
+        <div class="thread-body">
+          <span>A-SSCC'26</span>
+          <strong>PQ-SIM</strong>
+          <p>CIM-based approximate vector search acceleration for RAG.</p>
+        </div>
       </a>
       <a class="thread-item" href="{{ base_path }}/publication/ESSERC_26">
-        <span>ESSERC'26</span>
-        <strong>SwiftCIM</strong>
-        <p>ReRAM-coupled digital CIM accelerator for FlashAttention dataflow.</p>
+        <img class="thread-figure" src="{{ base_path }}/images/pubs/ESSERC_26.jpg" alt="SwiftCIM overall architecture" loading="lazy">
+        <div class="thread-body">
+          <span>ESSERC'26</span>
+          <strong>SwiftCIM</strong>
+          <p>ReRAM-coupled digital CIM accelerator for FlashAttention dataflow.</p>
+        </div>
       </a>
       <a class="thread-item" href="{{ base_path }}/publication/TVLSI_26">
-        <span>IEEE TVLSI</span>
-        <strong>FP8 DCIM</strong>
-        <p>Shift-aware aligned-mantissa bitwidth prediction for efficient FP8 computation on digital CIM.</p>
+        <img class="thread-figure" src="{{ base_path }}/images/pubs/TVLSI_26.jpg" alt="FP8 DCIM overall framework" loading="lazy">
+        <div class="thread-body">
+          <span>IEEE TVLSI</span>
+          <strong>FP8 DCIM</strong>
+          <p>Shift-aware aligned-mantissa bitwidth prediction for efficient FP8 computation on digital CIM.</p>
+        </div>
       </a>
       <a class="thread-item" href="{{ base_path }}/publication/DATE_26">
-        <span>DATE'26</span>
-        <strong>DS-CIM</strong>
-        <p>Digital stochastic CIM with accurate OR-accumulation for edge AI models.</p>
+        <img class="thread-figure" src="{{ base_path }}/images/pubs/DATE_26.jpg" alt="DS-CIM overall architecture" loading="lazy">
+        <div class="thread-body">
+          <span>DATE'26</span>
+          <strong>DS-CIM</strong>
+          <p>Digital stochastic CIM with accurate OR-accumulation for edge AI models.</p>
+        </div>
       </a>
       <a class="thread-item" href="{{ base_path }}/publication/BioCAS_25">
-        <span>BioCAS'25</span>
-        <strong>Wearable Medical RAG</strong>
-        <p>Memory-efficient retrieval architecture for RAG-enabled wearable medical LLM agents.</p>
+        <img class="thread-figure" src="{{ base_path }}/images/pubs/BioCAS_25.jpg" alt="Wearable Medical RAG architecture" loading="lazy">
+        <div class="thread-body">
+          <span>BioCAS'25</span>
+          <strong>Wearable Medical RAG</strong>
+          <p>Memory-efficient retrieval architecture for RAG-enabled wearable medical LLM agents.</p>
+        </div>
       </a>
       <a class="thread-item" href="{{ base_path }}/publication/ISLPED_25">
-        <span>ISLPED'25</span>
-        <strong>DIRC-RAG</strong>
-        <p>High-density digital In-ReRAM computation for edge RAG retrieval.</p>
+        <img class="thread-figure" src="{{ base_path }}/images/pubs/ISLPED_25.jpg" alt="DIRC-RAG architecture" loading="lazy">
+        <div class="thread-body">
+          <span>ISLPED'25</span>
+          <strong>DIRC-RAG</strong>
+          <p>High-density digital In-ReRAM computation for edge RAG retrieval.</p>
+        </div>
       </a>
       <a class="thread-item" href="{{ base_path }}/publication/DATE_25">
-        <span>DATE'25</span>
-        <strong>SynDCIM</strong>
-        <p>Performance-aware DCIM compiler with multi-spec subcircuit synthesis.</p>
+        <img class="thread-figure" src="{{ base_path }}/images/pubs/DATE_25.jpg" alt="SynDCIM overall framework" loading="lazy">
+        <div class="thread-body">
+          <span>DATE'25</span>
+          <strong>SynDCIM</strong>
+          <p>Performance-aware DCIM compiler with multi-spec subcircuit synthesis.</p>
+        </div>
       </a>
     </div>
   </section>
