@@ -140,6 +140,10 @@ redirect_from:
     </div>
     <div class="news-timeline">
       <article>
+        <time datetime="2026-08-20">Aug 20, 2026</time>
+        <p><strong>ICCD'26:</strong> Our paper <em>HyMoE-CIM: A Hybrid-Bit SRAM/ReRAM CIM Architecture with Hardware-Aware Token Dispatch for Mixture-of-Experts LLM Inference</em> was accepted.</p>
+      </article>
+      <article>
         <time datetime="2026-08-01">Aug 1, 2026</time>
         <p><strong>A-SSCC'26:</strong> My first-authored paper <em>PQ-SIM</em>, a CIM-based accelerator for approximate vector search in RAG, was accepted.</p>
       </article>
