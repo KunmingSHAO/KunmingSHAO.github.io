@@ -1,0 +1,7 @@
+{% include base_path %}
+<div class="pub-detail">
+  <p class="pub-detail__authors">{{ page.authors | replace: 'Kunming Shao', '<strong>Kunming Shao</strong>' }}</p>
+  <p class="pub-detail__venue"><span class="venue-badge venue-badge--{{ page.pub_type }}">{{ page.venue_short | default: page.venue }}</span><span>{{ page.venue_full }}</span>{% include pub-role.html pub=page %}</p>
+  <p class="pub-detail__links">{% include pub-links.html pub=page %}</p>
+  {% if page.thumb %}<figure class="pub-detail__figure"><img src="{{ base_path }}/images/pubs/{{ page.thumb }}" alt="{{ page.short | default: page.title }} overview"></figure>{% endif %}
+</div>

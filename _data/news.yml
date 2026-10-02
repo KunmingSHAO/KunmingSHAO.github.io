@@ -1,0 +1,102 @@
+# Newest first. The home page shows the first five; the rest sit under "Earlier news".
+# `text` is Markdown; link papers to their /publication/ pages.
+
+- date: 2026-09-27
+  tag: "arXiv"
+  text: "Two first-author preprints are on arXiv with code: [EfficientAgent](/publication/EfficientAgent_26) on KV-cache offloading for concurrent LLM agents, and [PQ-HSA](/publication/PQHSA_26) on hybrid sparse-approximate attention."
+
+- date: 2026-08-20
+  tag: "ICCD'26"
+  text: "Our paper [HyMoE-CIM](/publication/ICCD_26), a hybrid-bit SRAM/ReRAM CIM architecture with hardware-aware token dispatch for MoE LLM inference, was accepted."
+
+- date: 2026-08-01
+  tag: "A-SSCC'26"
+  text: "My first-authored paper [PQ-SIM](/publication/ASSCC_26), a CIM-based accelerator for approximate vector search in RAG, was accepted."
+
+- date: 2026-06-27
+  tag: "ICCAD'26"
+  text: "Two co-first-authored papers, Delta-MoE and DBS-CIM, were accepted."
+
+- date: 2026-06-27
+  tag: "GRF"
+  text: "A GRF project that I helped apply for and participate in was funded."
+
+- date: 2026-05-18
+  tag: "Award"
+  text: "I received the HKUST RedBird Academic Excellence Award."
+
+- date: 2026-05-14
+  tag: "ESSERC'26"
+  text: "My first-authored paper [SwiftCIM](/publication/ESSERC_26), a 55nm 23.2&mu;J/token ReRAM-coupled digital CIM accelerator for FlashAttention, was accepted."
+
+- date: 2026-05-13
+  tag: "TVLSI"
+  text: "The paper I led and co-first-authored on [FP8 digital CIM with on-the-fly aligned-mantissa bitwidth prediction](/publication/TVLSI_26) was accepted."
+
+- date: 2026-05-11
+  tag: "US Patent"
+  text: "Our co-authored patent on a hybrid computing-in-memory device and multi-level sensing method was approved and published."
+
+- date: 2026-05-04
+  tag: "CN Patent"
+  text: "Our co-authored patent on a hybrid CIM device and multi-level data-bit sensing method was approved and published."
+
+- date: 2025-11-05
+  tag: "DATE'26"
+  text: "My first-authored paper [DS-CIM](/publication/DATE_26), digital stochastic computing-in-memory with accurate OR-accumulation, was accepted."
+
+- date: 2025-09-08
+  tag: "A-SSCC'25"
+  text: "Our co-authored paper [Lemem](/publication/ASSCC_25), a learning-in-memory processor for edge DNN/SNN training and inference, was accepted."
+
+- date: 2025-08-01
+  tag: "BioCAS'25"
+  text: "The paper I led and co-first-authored on [memory-efficient retrieval for wearable medical LLM agents](/publication/BioCAS_25) was accepted."
+
+- date: 2025-07-18
+  tag: "TCAD"
+  text: "Our co-authored paper on [configurable dataflow and adaptive mapping for hybrid ReRAM/SRAM CIM](/publication/TCAD_26) was accepted."
+
+- date: 2025-07-16
+  tag: "Award"
+  text: "I received the IEEE CASS Student Travel Grant."
+
+- date: 2025-05-19
+  tag: "ISLPED'25"
+  text: "My first-authored paper [DIRC-RAG](/publication/ISLPED_25), edge RAG acceleration with digital in-ReRAM computation, was accepted."
+
+- date: 2025-02-26
+  tag: "DAC'25 WIP"
+  text: "My work-in-progress poster on AI accelerators based on approximate computing was accepted."
+
+- date: 2025-01-13
+  tag: "CICC'25"
+  text: "Our co-first-authored paper [E-NPU](/publication/CICC_25), an event-driven adaptive neural SoC for personalized medical wearables, was accepted."
+
+- date: 2025-01-09
+  tag: "ISCAS'25"
+  text: "Our co-first-authored paper on a [flexible precision-scaling DNN accelerator](/publication/ISCAS_25) was accepted."
+
+- date: 2024-12-06
+  tag: "PQE"
+  text: "I passed the PhD Qualifying Exam and continued as a PhD candidate."
+
+- date: 2024-11-13
+  tag: "DATE'25"
+  text: "My first-authored paper [SynDCIM](/publication/DATE_25), a performance-aware digital CIM compiler, was accepted."
+
+- date: 2024-07-13
+  tag: "ICCAD'24"
+  text: "Our co-authored paper [ReSCIM](/publication/ICCAD_24), variation-resilient in-memory computation with hybrid multi-level ReRAM and SRAM cells, was accepted."
+
+- date: 2023-06-19
+  tag: "Thesis"
+  text: "My BEng thesis, *Digital Compute-In-Memory Automatic Design Methodology*, was selected as an excellent graduation project at SCUT."
+
+- date: 2023-04-12
+  tag: "Award"
+  text: "I received the Hong Kong PhD Fellowship and the HKUST RedBird Award."
+
+- date: 2023-02-14
+  tag: "DAC'23"
+  text: "Our co-authored paper [AutoDCIM](/publication/DAC_23), an automated digital CIM compiler, was accepted."

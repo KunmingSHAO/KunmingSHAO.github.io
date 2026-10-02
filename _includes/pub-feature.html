@@ -1,0 +1,11 @@
+{% include base_path %}
+{% assign p = include.pub %}
+<article class="feature">
+  {% if p.thumb %}<a class="feature__thumb" href="{{ base_path }}{{ p.url }}" tabindex="-1" aria-hidden="true"><img src="{{ base_path }}/images/pubs/{{ p.thumb }}" alt="" loading="lazy"></a>{% endif %}
+  <div class="feature__body">
+    <p class="feature__kicker"><span class="venue-badge venue-badge--{{ p.pub_type }}">{{ p.venue_short }}</span>{% if p.area %}<span class="feature__area">{{ p.area }}</span>{% endif %}</p>
+    <h3 class="feature__title"><a href="{{ base_path }}{{ p.url }}">{{ p.title }}</a></h3>
+    <p class="feature__blurb">{{ p.blurb }}</p>
+    <p class="feature__meta">{% include pub-role.html pub=p %}{% include pub-links.html pub=p %}</p>
+  </div>
+</article>

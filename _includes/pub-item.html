@@ -1,0 +1,10 @@
+{% include base_path %}
+{% assign p = include.pub %}
+<article class="pub">
+  <div class="pub__venue"><span class="venue-badge venue-badge--{{ p.pub_type }}">{{ p.venue_short | default: p.venue }}</span></div>
+  <div class="pub__body">
+    {% assign h = include.level | default: 3 %}<h{{ h }} class="pub__title"><a href="{{ base_path }}{{ p.url }}">{{ p.title }}</a></h{{ h }}>
+    <p class="pub__authors">{{ p.authors | replace: 'Kunming Shao', '<strong>Kunming Shao</strong>' }}</p>
+    <p class="pub__meta"><span class="pub__venue-full">{{ p.venue_full }}</span>{% include pub-role.html pub=p %}{% include pub-links.html pub=p %}</p>
+  </div>
+</article>

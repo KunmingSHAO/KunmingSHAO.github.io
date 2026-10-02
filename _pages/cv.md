@@ -2,7 +2,7 @@
 layout: archive
 title: "Curriculum Vitae"
 permalink: /cv/
-author_profile: true
+author_profile: false
 redirect_from:
   - /resume
 ---
@@ -11,7 +11,7 @@ redirect_from:
 
 ## Profile
 
-I am a PhD candidate in Electronic and Computer Engineering at The Hong Kong University of Science and Technology (HKUST) and the AI Chip Center for Emerging Smart Systems (ACCESS). My research focuses on AI accelerator architecture, digital compute-in-memory, ReRAM/SRAM hybrid architectures, compiler automation, edge RAG systems, and quantization-aware efficient ML deployment.
+I am a PhD candidate in Electronic and Computer Engineering at The Hong Kong University of Science and Technology (HKUST) and the AI Chip Center for Emerging Smart Systems (ACCESS). My research focuses on AI accelerator architecture, digital compute-in-memory, ReRAM/SRAM hybrid architectures, compiler automation, edge RAG systems, quantization-aware efficient ML deployment, and LLM serving systems.
 
 I am advised by **Prof. Chi-Ying Tsui** and **Prof. Tim Kwang-Ting Cheng**. I expect to graduate in Summer 2027 and am interested in postdoctoral opportunities related to AI hardware and efficient intelligence systems.
 
@@ -51,6 +51,7 @@ Sep. 2019 - Jun. 2023
 
 ## Research Interests
 
+- LLM serving systems: KV-cache management for concurrent agents and sparse attention
 - Digital compute-in-memory circuits and architectures
 - AI accelerators for DNNs, SNNs, Transformers, and edge LLM workloads
 - ReRAM/SRAM hybrid in-memory computing and robust dataflow design
@@ -60,6 +61,12 @@ Sep. 2019 - Jun. 2023
 ## Selected Publications
 
 For the full list, please see my [publications page]({{ base_path }}/publications/) and [Google Scholar profile](https://scholar.google.com/citations?user=JU6McLoAAAAJ&hl=zh-CN).
+
+- **EfficientAgent: What Makes KV Cache Offloading Work for Concurrent Agents?**
+  arXiv preprint, 2026. First author. [arXiv](https://arxiv.org/abs/2609.33762) / [Code](https://github.com/KunmingSHAO/efficientagent_release)
+
+- **PQ-HSA: Reusing Product-Quantized Scores for Hybrid Sparse-Approximate Attention**
+  arXiv preprint, 2026. First author. [arXiv](https://arxiv.org/abs/2609.33746) / [Code](https://github.com/KunmingSHAO/pqhsa_release)
 
 - **PQ-SIM**
   A-SSCC, 2026. First author. CIM-based accelerator for approximate vector search in RAG.
@@ -81,6 +88,25 @@ For the full list, please see my [publications page]({{ base_path }}/publication
 
 - **AutoDCIM: An Automated Digital CIM Compiler**
   DAC, 2023.
+
+## Research Collaborations
+
+I coordinate a multi-institution collaboration across HKUST, SCUT, Westlake University, SYSU, WHU, and other partners on in-memory computation, approximate computing, efficient algorithms, and emerging non-volatile memories. The projects below highlight first/co-first author and corresponding-author roles.
+
+| Venue | Project | Leads |
+|---|---|---|
+| A-SSCC'26 | CIM-based approximate vector search for RAG | Kunming Shao (HKUST), Zhipeng Liao (Westlake) |
+| ICCAD'26 | MoE compression and scheduling optimization | Jiangnan Yu, Kunming Shao (HKUST) |
+| ICCAD'26 | Bit-block sparsity and quantization | Xu Chen (SCUT), Kunming Shao (HKUST) |
+| ESSERC'26 | L-0.5 memory for multi-head attention | Kunming Shao, Xiaomeng Wang (HKUST) |
+| IEEE TVLSI | FP8 computing on digital CIM | Liang Zhao (SCUT), Kunming Shao (HKUST) |
+| DATE'26 | Digital stochastic CIM | Kunming Shao (HKUST), Liang Zhao (SCUT) |
+| BioCAS'25 | Wearable edge devices | Zhipeng Liao (Westlake), Kunming Shao (HKUST) |
+| ISLPED'25 | Edge LLM and RAG acceleration | Kunming Shao (HKUST), Zhipeng Liao (Westlake), Jiangnan Yu, Xiaomeng Wang (HKUST) |
+| DAC'25 WIP | Approximate computing accelerator | Kunming Shao (HKUST), Liang Zhao (SCUT) |
+| CICC'25 | Medical neural SoC | Fengshi Tian (HKUST), Jinbo Chen (Westlake), Kunming Shao (HKUST) |
+| ISCAS'25 | Digital PE design | Liang Zhao (SCUT), Kunming Shao (HKUST) |
+| DATE'25 | DCIM circuit design and automation | Kunming Shao, Fengshi Tian (HKUST) |
 
 ## Honors and Awards
 
