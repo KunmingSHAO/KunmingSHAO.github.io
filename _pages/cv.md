@@ -62,6 +62,9 @@ Sep. 2019 - Jun. 2023
 
 For the full list, please see my [publications page]({{ base_path }}/publications/) and [Google Scholar profile](https://scholar.google.com/citations?user=JU6McLoAAAAJ&hl=zh-CN).
 
+- **FlagRot: Selective Rotation for Low-Bit KV Caches**
+  arXiv preprint, 2026. First author. [arXiv](https://arxiv.org/abs/2611.03992) / [Code](https://github.com/KunmingSHAO/FlagRot_releaser)
+
 - **EfficientAgent: What Makes KV Cache Offloading Work for Concurrent Agents?**
   arXiv preprint, 2026. First author. [arXiv](https://arxiv.org/abs/2609.33762) / [Code](https://github.com/KunmingSHAO/efficientagent_release)
 

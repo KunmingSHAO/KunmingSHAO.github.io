@@ -1,6 +1,10 @@
 # Newest first. The home page shows the first five; the rest sit under "Earlier news".
 # `text` is Markdown; link papers to their /publication/ pages.
 
+- date: 2026-11-02
+  tag: "arXiv"
+  text: "Our preprint [FlagRot](/publication/FlagRot_26) explores when to rotate keys for 2-bit KV-cache quantization. The [vLLM plugin and evaluation code](https://github.com/KunmingSHAO/FlagRot_releaser) are public."
+
 - date: 2026-09-27
   tag: "arXiv"
   text: "Two first-author preprints are on arXiv with code: [EfficientAgent](/publication/EfficientAgent_26) on KV-cache offloading for concurrent LLM agents, and [PQ-HSA](/publication/PQHSA_26) on hybrid sparse-approximate attention."
