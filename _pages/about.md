@@ -25,8 +25,8 @@ redirect_from:
         CIM accelerators for Transformers and retrieval, and LLM serving, where I study KV-cache management for agents and sparse attention.
       </p>
       <p class="intro__callout">
-        I expect to graduate in Summer 2027 and am looking for <strong>postdoctoral positions</strong> in AI hardware,
-        computing-in-memory, and efficient intelligence systems.
+        I am a research intern on the <strong>Tencent Hunyuan team</strong>, where I work on evaluating and
+        post-training large models for scientific applications (AI for Science).
       </p>
       <p class="intro__links">
         <a href="mailto:kshaoaa@connect.ust.hk"><i class="fas fa-envelope" aria-hidden="true"></i>Email</a>
