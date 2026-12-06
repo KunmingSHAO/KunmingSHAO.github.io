@@ -113,6 +113,7 @@ I coordinate a multi-institution collaboration across HKUST, SCUT, Westlake Univ
 
 ## Honors and Awards
 
+- [ICCAD Student Scholar](https://iccad.com/2026/student-scholar-program), 2026
 - HKUST RedBird Academic Excellence Award, 2026
 - IEEE CASS Student Travel Grant, Jul. 2025
 - HKUST Research Travel Grant, Mar. 2025

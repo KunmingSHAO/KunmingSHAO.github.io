@@ -1,6 +1,11 @@
 # Newest first. The home page shows the first five; the rest sit under "Earlier news".
 # `text` is Markdown; link papers to their /publication/ pages.
 
+# Dated to the start of the conference.
+- date: 2026-11-08
+  tag: "Award"
+  text: "I was selected for the [ICCAD 2026 Student Scholar Program](https://iccad.com/2026/student-scholar-program)."
+
 - date: 2026-11-02
   tag: "arXiv"
   text: "Our preprint [FlagRot](/publication/FlagRot_26) explores when to rotate keys for 2-bit KV-cache quantization. The [vLLM plugin and evaluation code](https://github.com/KunmingSHAO/FlagRot_releaser) are public."
